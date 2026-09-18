@@ -1,20 +1,20 @@
 # 💫 Hi 👋, I'm Begashev Oybek
 **A passionate Frontend-Developer || from Uzbekistan**
 
-Email Me 👉 ✉️ **smicro165@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **begashev.portfolio@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** Enter your project info here
-- 🌱 **I’m currently learning:** Enter your tech here
-- 👯 **I’m looking to collaborate on:** Enter your project name and info
-- 🤔 **I’m looking for help with:** Your project here
+- 🔭 **I’m currently working on:**  Web app
+- 🌱 **I’m currently learning:** Software engineer, Data engineer
+- 👯 **I’m looking to collaborate on:** Landing page, Ecommerce websites, Web apps
+// - 🤔 **I’m looking for help with:** Your project here
 - 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** Enter your email here
-- 😄 **Pronouns:** Imran Sir
+- 📫 **How to reach me:** begashev.portfolio@gmail.com
+- 😄 **Pronouns:** Begashev Oybek
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
 
 ## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/begashev) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/bgoybek) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/begashev) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/32435550) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/begashev1) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:smicro165@gmail.com) 
+[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/begashev) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/bgoybek) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/begashev) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/32435550) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/begashev1) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:begashev.portfolio@gmail.com) 
 
 
 ## 🏆 GitHub Trophies
