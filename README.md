@@ -6,7 +6,6 @@ Email Me 👉 ✉️ **begashev.portfolio@gmail.com** For Collaboration/Project 
 - 🔭 **I’m currently working on:**  Web app
 - 🌱 **I’m currently learning:** Software engineer, Data engineer
 - 👯 **I’m looking to collaborate on:** Landing page, Ecommerce websites, Web apps
-// - 🤔 **I’m looking for help with:** Your project here
 - 💬 **Ask me about:** Collaboration, Tech Support
 - 📫 **How to reach me:** begashev.portfolio@gmail.com
 - 😄 **Pronouns:** Begashev Oybek
